@@ -7,3 +7,5 @@ details and how to change this setting, see https://angular.dev/cli/analytics.
    npm install
 
    npm install electron --save-dev
+
+   npm install @angular/material@20 @angular/cdk@20
